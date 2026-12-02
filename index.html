@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>KŌBŌ ARCHIVE // AERO-01 PRISMA · 限量发售</title><meta content="KŌBŌ ARCHIVE DROP NO. 042 — AERO-01 PRISMA 限量球鞋 3D 档案展示与链上防伪抽签发售。" name="description"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;background-color:#0E0E10;color:#F4F3EF;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}
+.corner-bracket{position:relative;}
+.corner-bracket::before,.corner-bracket::after{content:'';position:absolute;width:7px;height:7px;border-color:inherit;}
+.corner-bracket::before{top:-1px;left:-1px;border-top-width:2px;border-left-width:2px;}
+.corner-bracket::after{bottom:-1px;right:-1px;border-bottom-width:2px;border-right-width:2px;}
+.reticle-box{transition:transform 0.25s cubic-bezier(0.22,1,0.36,1),border-color 0.25s ease,box-shadow 0.25s ease,background-color 0.25s ease;}
+.reticle-box:hover,.reticle-box.active{transform:scale(1.06);box-shadow:0 0 22px rgba(6,182,212,0.55);border-style:solid!important;z-index:10;}
+.loupe-lens{pointer-events:none;background-repeat:no-repeat;box-shadow:0 12px 40px rgba(0,0,0,0.88),0 0 0 1.5px rgba(6,182,212,0.85);}
+#viewport-3d-layer{touch-action:none;cursor:grab;perspective:1200px;}
+#viewport-3d-layer:active{cursor:grabbing;}
+.turntable-mask{-webkit-mask-image:radial-gradient(ellipse 76% 78% at 50% 50%,#000 58%,transparent 100%);mask-image:radial-gradient(ellipse 76% 78% at 50% 50%,#000 58%,transparent 100%);}
+.iridescent-sweep{background:linear-gradient(115deg,transparent 20%,rgba(6,182,212,0.22) 42%,rgba(168,85,247,0.24) 50%,rgba(255,77,45,0.2) 58%,transparent 80%);mix-blend-mode:screen;pointer-events:none;}
+</style><script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"obsidian":"#0E0E10","surface":"#16161A","surface-elevated":"#1E1E24","bone":"#F4F3EF","ash":"#8E8E93","hairline":"rgba(244,243,239,0.12)","vermilion":"#C84B31","electric-blue":"#2563EB","prisma-purple":"#A855F7","solar-coral":"#FF4D2D","aurora-cyan":"#06B6D4"},fontFamily:{display:["Space Grotesk","sans-serif"],mono:["Space Mono","monospace"],body:["Geist","Space Grotesk","sans-serif"]},borderRadius:{DEFAULT:"4px",sm:"2px",md:"4px",lg:"4px"}}}};</script></head><body class="bg-obsidian font-body text-bone antialiased selection:bg-electric-blue selection:text-bone"><header class="fixed top-0 w-full z-50 bg-obsidian/85 backdrop-blur-xl border-b border-hairline"><div class="h-16 w-full max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between"><div class="flex items-center gap-6"><a class="flex items-center gap-3 group" data-path="current-drop" href="#"><span class="font-display font-bold tracking-tight text-bone text-base uppercase">KOBO ARCHIVE</span><span class="font-mono text-[10px] tracking-widest text-ash uppercase px-1.5 py-0.5 border border-hairline rounded">SYS.01</span></a></div><nav class="hidden md:flex items-center gap-8" data-active-classes="text-bone font-medium border-b border-bone"><a class="text-xs font-mono tracking-widest uppercase text-ash hover:text-bone transition-colors py-1" data-path="current-drop" href="#">本期发售</a><a class="text-xs font-mono tracking-widest uppercase text-ash hover:text-bone transition-colors py-1" data-path="drop-calendar" href="#">发售日历</a><a class="text-xs font-mono tracking-widest uppercase text-ash hover:text-bone transition-colors py-1" data-path="archive-collection" href="#">档案库</a><a class="text-xs font-mono tracking-widest uppercase text-ash hover:text-bone transition-colors py-1" data-path="traceability-verification" href="#">防伪溯源</a></nav><div class="flex items-center gap-5"><div class="flex items-center gap-2 px-2.5 py-1 bg-surface border border-hairline rounded"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse"></span><span class="font-mono text-[10px] tracking-widest uppercase text-bone">DRAW OPEN</span></div><a class="text-xs font-mono tracking-wider uppercase text-ash hover:text-bone transition-colors hidden sm:block" data-path="user-raffles" href="#">我的抽签</a><div class="flex items-center pl-2 border-l border-hairline"><div class="w-8 h-8 rounded-full bg-gradient-to-tr from-electric-blue via-prisma-purple to-solar-coral p-[1.5px]"><div class="w-full h-full rounded-full bg-obsidian flex items-center justify-center"><span class="material-symbols-outlined text-[16px] text-bone">person</span></div></div></div></div></div></header><main class="w-full pt-16 bg-obsidian min-h-screen"><div class="flex flex-col w-full text-bone antialiased selection:bg-electric-blue selection:text-bone">
+<!-- ========================================================================= -->
+<!-- SECTION 01: HERO ASYMMETRIC SPLIT SCREEN (12 COLS)                       -->
+<!-- ========================================================================= -->
+<section class="w-full max-w-7xl mx-auto px-6 lg:px-12 py-8 lg:py-14">
+<!-- Top System Breadcrumb & Lat/Long Bar -->
+<div class="flex flex-wrap items-center justify-between pb-6 mb-8 border-b border-hairline gap-4 font-mono text-[11px] tracking-widest text-ash uppercase">
+<div class="flex items-center gap-3">
+<span class="text-bone">CATALOG // REPOSITORY</span>
+<span class="text-hairline">/</span>
+<span class="text-cyan-400">LOT. 2025-042-PRISMA</span>
+<span class="text-hairline">/</span>
+<span>VERIFIED ALLOCATION</span>
+</div>
+<div class="flex items-center gap-5">
+<span class="hidden sm:inline">PROVENANCE: TOKYO DESIGN LAB · ARCHIVE SPEC</span>
+<span class="px-2 py-0.5 bg-surface text-bone rounded border border-hairline">HASH: 0x8F9B...4C12</span>
+</div>
+</div>
+<!-- Main Asymmetric 12-Column Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+<!-- LEFT COLUMN: 5 COLS (SPECIFICATION, SIZING & DRAW INGESTION) -->
+<div class="lg:col-span-5 flex flex-col space-y-6">
+<!-- Live Status Pill & Edition Tag -->
+<div class="flex flex-wrap items-center gap-2 sm:gap-3">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-surface border border-cyan-500/30 rounded shadow-[0_0_15px_rgba(6,182,212,0.15)]">
+<span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
+<span class="font-mono text-[11px] font-medium tracking-wider text-cyan-300 uppercase">STATUS: LIVE RAFFLE / 抽签进行中</span>
+</div>
+<span class="font-mono text-xs text-ash tracking-widest uppercase">DROP NO. 042 — 全球限量 500 双</span>
+</div>
+<!-- Typography Stack: Subhead & Chromatic Gradient Headline -->
+<div class="space-y-1.5">
+<div class="font-mono text-xs text-ash tracking-[0.2em] uppercase" id="hero-colorway-subhead">
+            极光棱镜限定版 // POLYCHROMATIC AVANT-GARDE ARCHITECTURE
+          </div>
+<h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[3.25rem] tracking-tight leading-[1.05] bg-gradient-to-r from-blue-500 via-purple-400 to-rose-500 bg-clip-text text-transparent transition-all duration-500" id="hero-title-heading">
+            AERO-01 PRISMA
+          </h1>
+<div class="font-mono text-[11px] text-cyan-400/90 tracking-widest transition-colors duration-300" id="hero-colorway-code">
+            SPECTRUM SERIES / ULTRA-CHROMATIC FINISH · 01 PRISMA
+          </div>
+</div>
+<!-- Curated Narrative Paragraph -->
+<p class="text-ash font-body text-xs sm:text-[13px] leading-relaxed max-w-xl text-justify">
+          由 KŌBŌ 工坊与高分子光学复合材料实验室历时 22 个月联合研发。解构几何雕塑轮廓，采用液态电镀变色微涂层、多色偏光虹彩织物与全透光渐变聚氨酯缓冲中底，电光钴蓝 (#2563EB)、极光青绿 (#06B6D4) 与太阳耀橙 (#FF4D2D) 跃动交织，重新定义先锋运动鞋履的美学张力与物理极限。
+        </p>
+<!-- Live 4-Box Monospace Countdown HUD -->
+<div class="bg-surface p-4 rounded border border-hairline space-y-3">
+<div class="flex flex-wrap items-center justify-between gap-1.5 text-xs font-mono">
+<span class="text-ash uppercase tracking-wider">抽签截止倒计时 · 2025.04.12 18:00 (GMT+8)</span>
+<span class="text-cyan-400 animate-pulse font-bold">LIVE TELEMETRY</span>
+</div>
+<div class="grid grid-cols-4 gap-2 text-center font-mono">
+<div class="bg-surface-elevated py-2.5 rounded border border-hairline/80">
+<span class="block font-display text-xl sm:text-2xl font-bold text-bone" id="timer-days">02</span>
+<span class="text-[9px] uppercase tracking-widest text-ash">DAYS</span>
+</div>
+<div class="bg-surface-elevated py-2.5 rounded border border-hairline/80">
+<span class="block font-display text-xl sm:text-2xl font-bold text-bone" id="timer-hours">14</span>
+<span class="text-[9px] uppercase tracking-widest text-ash">HOURS</span>
+</div>
+<div class="bg-surface-elevated py-2.5 rounded border border-hairline/80">
+<span class="block font-display text-xl sm:text-2xl font-bold text-bone" id="timer-mins">38</span>
+<span class="text-[9px] uppercase tracking-widest text-ash">MINS</span>
+</div>
+<div class="bg-surface-elevated py-2.5 rounded border border-hairline/80">
+<span class="block font-display text-xl sm:text-2xl font-bold text-rose-400" id="timer-secs">37</span>
+<span class="text-[9px] uppercase tracking-widest text-ash">SECS</span>
+</div>
+</div>
+</div>
+<!-- Valuation Price Display -->
+<div class="flex flex-wrap items-baseline justify-between gap-2 border-b border-hairline pb-4">
+<div>
+<div class="font-mono text-[10px] tracking-widest text-ash uppercase">OFFICIAL ALLOCATION PRICE</div>
+<div class="font-display text-2xl sm:text-3xl font-bold tracking-tight text-bone">
+              RM 3,280 <span class="font-mono text-sm font-normal text-ash">MYR</span>
+</div>
+</div>
+<div class="text-right">
+<span class="inline-block font-mono text-[10px] text-ash bg-surface-elevated px-2 py-1 rounded border border-hairline">
+              含定制发光铝合金展示箱及加密芯片
+            </span>
+</div>
+</div>
+<!-- Size Matrix Selector -->
+<div class="space-y-2.5">
+<div class="flex items-center justify-between text-xs font-mono">
+<span class="text-bone uppercase tracking-wider">选择抽签鞋码 // SPECIFY SIZE</span>
+<button class="text-ash hover:text-cyan-400 transition-colors underline underline-offset-4 text-[11px]">尺码测量指南 (SIZE GUIDE)</button>
+</div>
+<div class="grid grid-cols-5 gap-2" id="size-selector-grid">
+<button class="size-btn group flex flex-col items-center justify-center py-2.5 px-1 bg-surface-elevated hover:bg-surface border border-hairline hover:border-ash/50 rounded transition-all text-center" type="button">
+<span class="font-mono text-xs font-bold text-bone">40.5</span>
+<span class="font-mono text-[9px] text-ash group-hover:text-bone">US 7.5</span>
+</button>
+<button class="size-btn group flex flex-col items-center justify-center py-2.5 px-1 bg-surface-elevated hover:bg-surface border border-hairline hover:border-ash/50 rounded transition-all text-center" type="button">
+<span class="font-mono text-xs font-bold text-bone">41.0</span>
+<span class="font-mono text-[9px] text-ash group-hover:text-bone">US 8.0</span>
+</button>
+<!-- Default Active Item with Cyan Highlight -->
+<button class="size-btn group flex flex-col items-center justify-center py-2.5 px-1 bg-surface-elevated border-2 border-cyan-400 rounded shadow-[0_0_12px_rgba(6,182,212,0.35)] transition-all text-center relative overflow-hidden" type="button">
+<div class="absolute top-0 right-0 w-2 h-2 bg-cyan-400 rounded-bl-sm"></div>
+<span class="font-mono text-xs font-bold text-cyan-300">42.0</span>
+<span class="font-mono text-[9px] text-cyan-400">US 8.5</span>
+</button>
+<button class="size-btn group flex flex-col items-center justify-center py-2.5 px-1 bg-surface-elevated hover:bg-surface border border-hairline hover:border-ash/50 rounded transition-all text-center" type="button">
+<span class="font-mono text-xs font-bold text-bone">42.5</span>
+<span class="font-mono text-[9px] text-ash group-hover:text-bone">US 9.0</span>
+</button>
+<button class="size-btn group flex flex-col items-center justify-center py-2.5 px-1 bg-surface-elevated hover:bg-surface border border-hairline hover:border-ash/50 rounded transition-all text-center" type="button">
+<span class="font-mono text-xs font-bold text-bone">43.0</span>
+<span class="font-mono text-[9px] text-ash group-hover:text-bone">US 9.5</span>
+</button>
+</div>
+<div class="flex flex-wrap justify-between items-center gap-1 text-[10px] font-mono text-ash pt-0.5">
+<span>● 标准专业包裹鞋楦 (ARCH TIGHT FIT)</span>
+<span class="text-cyan-400/80">当前已选：EU 42.0 / US 8.5 (中签率估算 4.8%)</span>
+</div>
+</div>
+<!-- Primary Action CTA Button & Security Guarantees -->
+<div class="space-y-3 pt-2">
+<button class="w-full relative group overflow-hidden bg-bone hover:bg-white text-obsidian font-display font-bold text-sm tracking-wider uppercase py-4 px-6 rounded transition-all duration-200 flex items-center justify-center gap-3 shadow-[0_4px_25px_rgba(244,243,239,0.15)] active:scale-[0.99]" id="enter-draw-btn" type="button">
+<span class="relative z-10 text-obsidian group-hover:text-black">立即参与抽签 (ENTER ALLOCATION DRAW)</span>
+<span class="material-symbols-outlined text-base relative z-10 transition-transform group-hover:translate-x-1">arrow_forward</span>
+<div class="absolute inset-0 bg-gradient-to-r from-cyan-400/20 via-purple-400/20 to-rose-400/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</button>
+<!-- Security Metadata Pills -->
+<div class="grid grid-cols-3 gap-2 pt-1 font-mono text-[10px] text-ash tracking-wide text-center">
+<div class="p-2 bg-surface rounded border border-hairline/60">
+<span class="text-cyan-400 block mb-0.5 font-bold">● 实名制认证</span>
+<span>1人仅限1签</span>
+</div>
+<div class="p-2 bg-surface rounded border border-hairline/60">
+<span class="text-purple-400 block mb-0.5 font-bold">● 免预授权资金</span>
+<span>中签后30分结算</span>
+</div>
+<div class="p-2 bg-surface rounded border border-hairline/60">
+<span class="text-rose-400 block mb-0.5 font-bold">● 智能合约摇号</span>
+<span>公开链上种子哈希</span>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: 7 COLS (INTERACTIVE 3D STAGE & SQUARE MAGNIFIED RETICLES) -->
+<div class="lg:col-span-7 flex flex-col space-y-3">
+<!-- Viewport Top Controller Bar -->
+<div class="flex flex-col gap-2 p-2.5 bg-surface border border-hairline rounded text-xs font-mono">
+<div class="flex flex-wrap items-center justify-between gap-2">
+<!-- Mode Switcher (3D GLB Default Active) -->
+<div class="flex items-center gap-1.5 bg-surface-elevated p-1 rounded border border-hairline">
+<button class="px-2.5 py-1 text-[11px] font-medium tracking-wider text-ash hover:text-bone rounded transition-colors uppercase" id="view-2d-btn" type="button">
+              2D 细节透视
+            </button>
+<button class="px-2.5 py-1 text-[11px] font-medium tracking-wider bg-bone text-obsidian rounded transition-colors uppercase flex items-center gap-1" id="view-3d-btn" type="button">
+<span class="material-symbols-outlined text-[13px]">360</span>
+<span>3D 展台交互</span>
+</button>
+</div>
+<!-- Reticle & Loupe Visibility Toggles (for 2D) + Quick 3D Material Badge -->
+<div class="flex items-center gap-2">
+<button class="px-2 py-1 text-[10px] text-cyan-400 font-mono tracking-wider flex items-center gap-1 transition-colors rounded border border-cyan-500/30 bg-cyan-950/20" id="toggle-reticles" type="button">
+<span class="material-symbols-outlined text-xs">adjust</span>
+<span>方框标定: ON</span>
+</button>
+<button class="px-2 py-1 text-[10px] text-ash hover:text-cyan-400 font-mono tracking-wider flex items-center gap-1 transition-colors rounded border border-hairline" id="toggle-loupe" type="button">
+<span class="material-symbols-outlined text-xs">zoom_in</span>
+<span>放大镜: OFF</span>
+</button>
+</div>
+</div>
+<!-- Colorway / Spectrum Swatch Selector (3 Bespoke GLB + 2D Editions) -->
+<div class="flex flex-wrap items-center gap-1.5 pt-1.5 border-t border-hairline/70" id="colorway-switcher">
+<span class="text-[9px] text-ash tracking-widest uppercase mr-1">COLORWAY:</span>
+<button class="colorway-btn inline-flex items-center gap-1.5 px-2 py-1 text-[10px] tracking-wider rounded border border-cyan-400 bg-cyan-950/40 text-cyan-300 font-mono transition-all" data-colorway="prisma" type="button">
+<span class="w-2.5 h-2.5 rounded-full shrink-0 border border-white/25" style="background:linear-gradient(135deg,#2563EB 0%,#A855F7 52%,#FF4D2D 100%)"></span>
+<span>棱镜虹彩 PRISMA</span>
+</button>
+<button class="colorway-btn inline-flex items-center gap-1.5 px-2 py-1 text-[10px] tracking-wider rounded border border-hairline text-ash hover:text-bone font-mono transition-all" data-colorway="solar" type="button">
+<span class="w-2.5 h-2.5 rounded-full shrink-0 border border-white/25" style="background:linear-gradient(135deg,#DC2626 0%,#F97316 55%,#FACC15 100%)"></span>
+<span>熔岩珊瑚 SOLAR</span>
+</button>
+<button class="colorway-btn inline-flex items-center gap-1.5 px-2 py-1 text-[10px] tracking-wider rounded border border-hairline text-ash hover:text-bone font-mono transition-all" data-colorway="glacier" type="button">
+<span class="w-2.5 h-2.5 rounded-full shrink-0 border border-white/25" style="background:linear-gradient(135deg,#F1F5F9 0%,#CBD5E1 52%,#38BDF8 100%)"></span>
+<span>冰川铂银 GLACIER</span>
+</button>
+</div>
+</div>
+<!-- Central Sneaker Viewport Plinth Container (3D mobile 4:3 spacious stage, desktop & 2D exact 16:9) -->
+<div class="relative w-full aspect-[4/3] sm:aspect-[16/9] bg-[#0B0B0D] rounded border border-hairline overflow-hidden flex items-center justify-center group select-none shadow-2xl" id="sneaker-stage">
+<!-- Dynamic Radial Chromatic Glow Behind Shoe -->
+<div class="absolute w-[85%] h-[85%] rounded-full bg-gradient-to-tr from-blue-600/20 via-purple-600/20 to-rose-500/20 blur-3xl pointer-events-none transition-all duration-700" id="stage-glow"></div>
+<!-- Architectural Reticle Coordinate Watermarks (Single non-overlapping flex bar) -->
+<div class="absolute top-2.5 inset-x-3 sm:inset-x-3.5 z-30 flex items-center justify-between gap-2 font-mono text-[9px] text-ash/75 tracking-wider sm:tracking-widest uppercase pointer-events-none">
+<div class="min-w-0 truncate">
+<span class="hidden sm:inline">STAGE_CAD // KOBO-SPEC-042 · </span><span class="text-cyan-300" id="stage-mode-readout">GLB PBR 3D 自由轨道</span>
+</div>
+<div class="shrink-0 max-w-[46%] sm:max-w-none truncate text-right">
+<span class="hidden sm:inline">LIGHT: </span><span class="text-cyan-300" id="stage-lighting-label">PRISMA IRIDESCENT</span>
+</div>
+</div>
+
+<!-- 2D VIEWPORT LAYER -->
+<div class="relative z-10 w-full h-full flex items-center justify-center" id="viewport-2d-layer">
+<!-- Primary Hero Sneaker Imagery (Full 16:9 exact fit, zero padding drift) -->
+<img alt="AERO-01 PRISMA Polychromatic Sneaker" class="relative z-10 w-full h-full object-cover transition-all duration-500" fetchpriority="high" id="hero-sneaker-img" src="assets/prisma-hero.jpg"/>
+
+<!-- Dynamic SVG Leader Line connecting active reticle to inline magnified square callout (hidden on narrow mobile to avoid clutter) -->
+<svg class="hidden sm:block absolute inset-0 w-full h-full z-20 pointer-events-none transition-opacity duration-300" id="callout-leader-svg" preserveAspectRatio="none" viewBox="0 0 1000 562">
+<polyline fill="none" id="callout-leader-line" points="345,326 245,210 175,210" stroke="#06B6D4" stroke-dasharray="4,3" stroke-width="1.6"></polyline>
+<circle cx="345" cy="326" fill="#06B6D4" id="callout-leader-dot" r="4"></circle>
+</svg>
+
+<!-- Inline Floating Square Optical Zoom Callout Box (Desktop only; mobile uses dedicated panel below stage to prevent occlusion) -->
+<div class="hidden sm:block absolute top-9 left-3.5 z-30 w-32 sm:w-36 bg-obsidian/92 backdrop-blur-md rounded-sm border border-cyan-400/75 shadow-[0_10px_30px_rgba(0,0,0,0.85)] overflow-hidden transition-all duration-300 pointer-events-none" id="stage-inline-loupe">
+<div class="px-2 py-1 bg-surface/95 border-b border-hairline flex items-center justify-between font-mono text-[8px]">
+<span class="text-cyan-300 font-bold tracking-wider" id="inline-loupe-tag">01 虹彩鞋面</span>
+<span class="text-bone bg-cyan-500/20 px-1 rounded" id="inline-loupe-zoom">3.5X</span>
+</div>
+<div class="relative w-full aspect-square bg-obsidian overflow-hidden">
+<div class="w-full h-full bg-no-repeat transition-[background-position,background-size] duration-200" id="inline-loupe-crop" style="background-image:url('assets/prisma-hero.jpg');background-size:350% 350%;background-position:34% 58%;"></div>
+<!-- Optical Crosshair inside inline zoom frame -->
+<div class="absolute inset-0 pointer-events-none flex items-center justify-center">
+<div class="w-6 h-6 border border-cyan-400/70"></div>
+<div class="absolute inset-x-0 h-[1px] bg-cyan-400/20"></div>
+<div class="absolute inset-y-0 w-[1px] bg-cyan-400/20"></div>
+</div>
+</div>
+</div>
+
+<!-- Interactive Mouse-Follow Square Optical Loupe (when Loupe mode ON) -->
+<div class="loupe-lens hidden absolute z-40 w-44 h-44 rounded-sm border-2 border-cyan-400 bg-obsidian overflow-hidden" id="square-loupe">
+<div class="absolute inset-0 pointer-events-none border border-white/15"></div>
+<div class="absolute top-1 left-1.5 font-mono text-[8px] text-cyan-300 bg-obsidian/90 px-1.5 py-0.5 rounded">3.0X 实时光学放大</div>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="w-5 h-5 border border-cyan-400/80"></div>
+</div>
+</div>
+
+<!-- Reticle Layer (4 Precision Square Callout Boxes accurately aligned ON the sneaker) -->
+<div class="absolute inset-0 z-20 pointer-events-none transition-opacity duration-300" id="reticle-layer">
+<!-- RETICLE 01: Forefoot Iridescent Mesh Upper -->
+<button class="reticle-box active pointer-events-auto absolute top-[51%] left-[28.5%] w-[11%] h-[15%] border border-dashed border-cyan-400 bg-cyan-500/15 rounded-sm corner-bracket flex items-center justify-center cursor-pointer" data-detail="upper" id="reticle-upper" type="button" title="点击方框放大查看：01 虹彩编织鞋面">
+<span class="w-2 h-2 bg-cyan-400 rounded-full animate-ping absolute"></span>
+<span class="w-1.5 h-1.5 bg-cyan-300 rounded-full relative"></span>
+<span class="absolute -bottom-5 left-0 font-mono text-[8px] tracking-wider text-cyan-300 bg-obsidian/95 px-1 sm:px-1.5 py-0.5 border border-cyan-500/50 rounded whitespace-nowrap leading-none"><span>01</span><span class="hidden sm:inline"> 虹彩鞋面</span></span>
+</button>
+<!-- RETICLE 02: Dynamic Lacing & Solar Coral Midfoot Wing -->
+<button class="reticle-box pointer-events-auto absolute top-[43%] left-[44.5%] w-[11.5%] h-[14.5%] border border-dashed border-amber-400/85 bg-amber-500/10 rounded-sm corner-bracket flex items-center justify-center cursor-pointer" data-detail="wing" id="reticle-wing" type="button" title="点击方框放大查看：02 耀橙飞翼与鞋带">
+<span class="w-1.5 h-1.5 bg-amber-400 rounded-full"></span>
+<span class="absolute -top-5 right-0 font-mono text-[8px] tracking-wider text-amber-300 bg-obsidian/95 px-1 sm:px-1.5 py-0.5 border border-amber-500/50 rounded whitespace-nowrap leading-none"><span>02</span><span class="hidden sm:inline"> 耀橙飞翼</span></span>
+</button>
+<!-- RETICLE 03: Hollow Translucent Midsole & 3K Carbon Chassis -->
+<button class="reticle-box pointer-events-auto absolute top-[60%] left-[49%] w-[13%] h-[12.5%] border border-dashed border-rose-400/85 bg-rose-500/10 rounded-sm corner-bracket flex items-center justify-center cursor-pointer" data-detail="chassis" id="reticle-chassis" type="button" title="点击方框放大查看：03 镂空气垫与3K碳板">
+<span class="w-1.5 h-1.5 bg-rose-400 rounded-full"></span>
+<span class="absolute -bottom-5 left-0 font-mono text-[8px] tracking-wider text-rose-300 bg-obsidian/95 px-1 sm:px-1.5 py-0.5 border border-rose-500/50 rounded whitespace-nowrap leading-none"><span>03</span><span class="hidden sm:inline"> 气垫碳板</span></span>
+</button>
+<!-- RETICLE 04: Mirror Liquid-Chrome Heel Stabilizer Cage -->
+<button class="reticle-box pointer-events-auto absolute top-[47%] left-[62.5%] w-[11%] h-[16%] border border-dashed border-purple-400/85 bg-purple-500/10 rounded-sm corner-bracket flex items-center justify-center cursor-pointer" data-detail="heel" id="reticle-heel" type="button" title="点击方框放大查看：04 液态电镀后跟">
+<span class="w-1.5 h-1.5 bg-purple-400 rounded-full"></span>
+<span class="absolute -top-5 left-0 font-mono text-[8px] tracking-wider text-purple-300 bg-obsidian/95 px-1 sm:px-1.5 py-0.5 border border-purple-500/50 rounded whitespace-nowrap leading-none"><span>04</span><span class="hidden sm:inline"> 电镀后跟</span></span>
+</button>
+</div>
+</div>
+
+<!-- 3D VIEWPORT LAYER (True 360° Free-Orbit Real-Time WebGL GLB PBR 3D Sneaker Model) -->
+<div class="hidden absolute inset-0 z-20 w-full h-full overflow-hidden bg-[#08080B]" id="viewport-3d-layer">
+<!-- Real-Time Three.js 3D Sneaker Canvas -->
+<canvas class="absolute inset-0 w-full h-full block z-10" id="sneaker-3d-canvas"></canvas>
+
+<!-- GLB Model Loading Progress Overlay -->
+<div class="absolute inset-0 z-30 flex flex-col items-center justify-center gap-3 bg-[#08080B]/90 backdrop-blur-md transition-opacity duration-500" id="glb-loading-overlay">
+<div class="w-10 h-10 rounded-full border-2 border-cyan-400/25 border-t-cyan-400 animate-spin"></div>
+<div class="font-mono text-[11px] tracking-widest uppercase text-cyan-300" id="glb-loading-text">LOADING 3D GLB MESH... 0%</div>
+<div class="w-48 h-1 bg-surface-elevated rounded-full overflow-hidden border border-hairline">
+<div class="h-full bg-gradient-to-r from-blue-500 via-cyan-400 to-purple-400 transition-all duration-150" id="glb-loading-bar" style="width:8%"></div>
+</div>
+</div>
+
+<!-- 3D Free-Orbit Mode Badge (Desktop only so mobile 3D stage stays completely unobstructed) -->
+<div class="hidden sm:flex absolute top-9 left-3.5 z-20 pointer-events-none items-center gap-2">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-obsidian/80 backdrop-blur-md border border-cyan-500/40 rounded font-mono text-[9px] text-cyan-300">
+<span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-ping"></span>
+<span>GLB PBR 3D // FREE-ORBIT 360°</span>
+</div>
+</div>
+</div>
+</div>
+
+<!-- 3D INTERACTION CONTROLS BAR (Dedicated dock below stage — never occludes the 3D sneaker on mobile or desktop) -->
+<div class="bg-surface/90 px-3 py-2 rounded border border-hairline flex flex-wrap items-center justify-between gap-2 font-mono text-[10px]" id="controls-3d-bar">
+<div class="flex items-center gap-1.5 text-ash">
+<span class="material-symbols-outlined text-xs text-cyan-400 shrink-0">360</span>
+<span class="sm:hidden">单指拖拽 360° 旋转 · 双指/按钮缩放</span>
+<span class="hidden sm:inline">按住拖拽 360° 任意球面视角（可翻转至底面/顶面）· 滚轮缩放</span>
+</div>
+<div class="flex items-center gap-1.5 text-[10px]">
+<button class="px-2.5 py-1 bg-obsidian/85 hover:bg-surface-elevated border border-purple-400/50 text-purple-300 rounded transition-colors flex items-center gap-1" id="btn-explode-3d" type="button">
+<span class="material-symbols-outlined text-xs">layers</span>
+<span>剖面透视: OFF</span>
+</button>
+<button class="px-2.5 py-1 bg-obsidian/85 hover:bg-surface-elevated border border-hairline hover:border-cyan-400/60 text-ash hover:text-cyan-300 rounded transition-colors flex items-center gap-1" id="btn-wireframe-3d" type="button">
+<span class="material-symbols-outlined text-xs">grid_4x4</span>
+<span>线框透视: OFF</span>
+</button>
+</div>
+</div>
+
+<!-- 2D SIX-ANGLE PERSPECTIVE STRIP (外侧 / 前侧45° / 正前侧 / 内侧 / 电镀后跟 / 鞋底NFC) -->
+<div class="bg-surface/90 p-2.5 rounded border border-hairline space-y-2 transition-all duration-300" id="view2d-angle-strip">
+<div class="flex items-center justify-between font-mono text-[10px]">
+<span class="text-cyan-400 tracking-wider uppercase flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
+<span>2D 全方位六视角实拍切换 // 6 PERSPECTIVES</span>
+</span>
+<span class="text-ash hidden sm:inline" id="view2d-active-angle-label">当前视角：01 外侧全貌</span>
+</div>
+<div class="grid grid-cols-3 sm:grid-cols-6 gap-2" id="quick-angle-cards">
+<button class="angle-card p-1.5 bg-surface-elevated rounded border border-cyan-400 cursor-pointer transition-all flex flex-col items-center gap-1 text-center" data-angle="outer" type="button">
+<div class="w-full aspect-[16/10] rounded-sm bg-obsidian overflow-hidden border border-hairline">
+<img alt="外侧全貌" class="w-full h-full object-cover" src="assets/prisma-hero.jpg"/>
+</div>
+<span class="font-mono text-[10px] text-cyan-300 font-bold leading-tight">外侧</span>
+</button>
+<button class="angle-card p-1.5 bg-surface hover:bg-surface-elevated rounded border border-hairline hover:border-ash/50 cursor-pointer transition-all flex flex-col items-center gap-1 text-center" data-angle="front45" type="button">
+<div class="w-full aspect-[16/10] rounded-sm bg-obsidian overflow-hidden border border-hairline">
+<img alt="前侧45度" class="w-full h-full object-cover" src="assets/prisma-front45.jpg"/>
+</div>
+<span class="font-mono text-[10px] text-ash leading-tight">前侧 45°</span>
+</button>
+<button class="angle-card p-1.5 bg-surface hover:bg-surface-elevated rounded border border-hairline hover:border-ash/50 cursor-pointer transition-all flex flex-col items-center gap-1 text-center" data-angle="front" type="button">
+<div class="w-full aspect-[16/10] rounded-sm bg-obsidian overflow-hidden border border-hairline">
+<img alt="正前侧" class="w-full h-full object-cover" src="assets/prisma-front.jpg"/>
+</div>
+<span class="font-mono text-[10px] text-ash leading-tight">正前侧</span>
+</button>
+<button class="angle-card p-1.5 bg-surface hover:bg-surface-elevated rounded border border-hairline hover:border-ash/50 cursor-pointer transition-all flex flex-col items-center gap-1 text-center" data-angle="medial" type="button">
+<div class="w-full aspect-[16/10] rounded-sm bg-obsidian overflow-hidden border border-hairline">
+<img alt="内侧" class="w-full h-full object-cover" src="assets/prisma-medial.jpg"/>
+</div>
+<span class="font-mono text-[10px] text-ash leading-tight">内侧</span>
+</button>
+<button class="angle-card p-1.5 bg-surface hover:bg-surface-elevated rounded border border-hairline hover:border-ash/50 cursor-pointer transition-all flex flex-col items-center gap-1 text-center" data-angle="heel" type="button">
+<div class="w-full aspect-[16/10] rounded-sm bg-obsidian overflow-hidden border border-hairline">
+<img alt="电镀后跟" class="w-full h-full object-cover" src="assets/prisma-rear45.jpg"/>
+</div>
+<span class="font-mono text-[10px] text-ash leading-tight">电镀后跟</span>
+</button>
+<button class="angle-card p-1.5 bg-surface hover:bg-surface-elevated rounded border border-hairline hover:border-ash/50 cursor-pointer transition-all flex flex-col items-center gap-1 text-center" data-angle="outsole" type="button">
+<div class="w-full aspect-[16/10] rounded-sm bg-obsidian overflow-hidden border border-hairline">
+<img alt="鞋底NFC" class="w-full h-full object-cover" src="assets/prisma-outsole.jpg"/>
+</div>
+<span class="font-mono text-[10px] text-ash leading-tight">鞋底 NFC</span>
+</button>
+</div>
+</div>
+
+<!-- DUAL-FRAME MAGNIFIED DETAIL INSPECTION PANEL (Dedicated high-clarity panel below stage) -->
+<div class="w-full bg-surface/95 backdrop-blur-xl p-3.5 rounded border border-cyan-400/60 shadow-lg transition-all duration-300" id="magnified-detail-card">
+<div class="flex flex-wrap items-center justify-between gap-2 mb-3 pb-2 border-b border-hairline">
+<span class="font-mono text-[10px] font-bold uppercase tracking-wider text-cyan-400 flex items-center gap-1.5" id="detail-card-badge">
+<span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse"></span>
+<span>FOCUS 01 // 3.5X SQUARE OPTICAL MAGNIFIER</span>
+</span>
+<div class="flex flex-wrap items-center gap-1" id="detail-tab-bar">
+<button class="detail-tab-dot px-2 py-0.5 rounded-sm font-mono text-[10px] bg-cyan-400 text-obsidian font-bold" data-detail="upper" type="button">01 虹彩鞋面</button>
+<button class="detail-tab-dot px-2 py-0.5 rounded-sm font-mono text-[10px] bg-surface-elevated text-ash hover:text-bone border border-hairline" data-detail="wing" type="button">02 耀橙飞翼</button>
+<button class="detail-tab-dot px-2 py-0.5 rounded-sm font-mono text-[10px] bg-surface-elevated text-ash hover:text-bone border border-hairline" data-detail="chassis" type="button">03 气垫碳板</button>
+<button class="detail-tab-dot px-2 py-0.5 rounded-sm font-mono text-[10px] bg-surface-elevated text-ash hover:text-bone border border-hairline" data-detail="heel" type="button">04 电镀后跟</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-12 gap-3.5 items-center">
+<!-- Frame A: Live 3.5X Square Crop directly from reticle zone -->
+<div class="sm:col-span-3 flex flex-col gap-1">
+<div class="w-full aspect-square max-w-[128px] rounded-sm overflow-hidden border border-cyan-400/60 bg-obsidian relative corner-bracket">
+<div class="w-full h-full bg-no-repeat transition-[background-position,background-size] duration-200" id="detail-card-crop" style="background-image:url('assets/prisma-hero.jpg');background-size:350% 350%;background-position:34% 58%;"></div>
+<span class="absolute bottom-1 right-1 bg-obsidian/90 font-mono text-[8px] text-cyan-300 px-1 py-0.5 rounded-sm border border-cyan-500/40" id="detail-card-zoom">3.5X 框选放大</span>
+</div>
+</div>
+<!-- Frame B: Dedicated High-Res Macro / Multi-Angle Photo -->
+<div class="sm:col-span-4 flex flex-col gap-1">
+<div class="w-full aspect-[4/3] rounded-sm overflow-hidden border border-hairline bg-obsidian relative">
+<img alt="Dedicated macro angle preview" class="w-full h-full object-cover transition-all duration-500" id="detail-card-img" src="assets/prisma-upper.jpg"/>
+<span class="absolute bottom-1 left-1 bg-obsidian/85 font-mono text-[8px] text-bone px-1.5 py-0.5 rounded-sm border border-hairline" id="detail-card-macro-tag">LAB MACRO // 专属微距</span>
+</div>
+</div>
+<!-- Narrative & Tech Specs -->
+<div class="sm:col-span-5 space-y-1.5 min-w-0">
+<div class="font-display text-sm font-bold text-bone leading-snug" id="detail-card-title">虹彩微棱镜编织鞋面</div>
+<p class="font-body text-xs text-ash leading-relaxed" id="detail-card-desc">前掌与鞋身采用 16 次梯度浸染高密度偏光编织网布，结合热熔压合立体骨架，在光线折射下呈现电光钴蓝与极光紫的连续跃迁。</p>
+<div class="font-mono text-[10px] text-cyan-300/90 pt-1 border-t border-hairline/70" id="detail-card-spec">SPECTRAL: 420–680nm · 8 针/英寸</div>
+</div>
+</div>
+</div>
+<!-- Bottom HUD Telemetry Strip -->
+<div class="bg-surface p-3 rounded border border-hairline flex flex-col md:flex-row items-center justify-between gap-3 text-xs font-mono">
+<!-- Real-Time 3D Angle Indicator -->
+<div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 text-ash text-[11px]">
+<span class="flex items-center gap-1.5 text-cyan-400" id="hud-orbit-status">
+<span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
+              2D DETAIL READY
+            </span>
+<span class="text-hairline hidden sm:inline">|</span>
+<span>YAW: <strong class="text-bone" id="hud-yaw">0.0°</strong></span>
+<span>PITCH: <strong class="text-bone" id="hud-pitch">0.0°</strong></span>
+<span>ZOOM: <strong class="text-bone" id="hud-zoom">1.0X</strong></span>
+</div>
+<!-- Control Action Triggers -->
+<div class="flex flex-wrap items-center justify-center gap-2">
+<button class="px-2 py-1 bg-surface-elevated hover:bg-surface border border-hairline hover:border-ash/50 rounded text-[10px] text-bone transition-colors uppercase" id="btn-zoom-in" type="button">
+              [+] ZOOM IN
+            </button>
+<button class="px-2 py-1 bg-surface-elevated hover:bg-surface border border-hairline hover:border-ash/50 rounded text-[10px] text-bone transition-colors uppercase" id="btn-reset-view" type="button">
+              [-] RESET VIEW
+            </button>
+<button class="px-2 py-1 bg-surface-elevated hover:bg-surface border border-cyan-400/60 rounded text-[10px] text-cyan-400 transition-colors uppercase" id="btn-auto-orbit" type="button">
+              [↻] AUTO-ORBIT (ON)
+            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- SECTION 02: CRAFTSMANSHIP & MAGNIFIED DETAIL LOUPE BREAKDOWN              -->
+<!-- ========================================================================= -->
+<section class="w-full max-w-7xl mx-auto px-6 lg:px-12 py-16 border-t border-hairline space-y-12">
+<!-- Section Architectural Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-hairline">
+<div>
+<div class="font-mono text-xs text-cyan-400 tracking-widest uppercase">LABORATORY CRAFTSMANSHIP &amp; MATERIAL DECONSTRUCTION</div>
+<h2 class="font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-bone uppercase mt-1">
+          极光鞋工学与先锋材质解构
+        </h2>
+</div>
+<div class="font-mono text-xs text-ash tracking-wider max-w-sm text-right hidden md:block">
+        ARCHITECTURAL DISSECTION OF 2 MULTI-LAYER TECHNICAL SUB-ASSEMBLIES.
+      </div>
+</div>
+<!-- SPEC 01: UPPER ARCHITECTURE (Asymmetric 2-Column) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center bg-surface p-4 sm:p-8 rounded border border-hairline">
+<!-- Left Visual with Responsive Square Loupe Card (Below image on mobile, floating overlay on desktop) -->
+<div class="lg:col-span-6 relative">
+<div class="relative rounded overflow-hidden border border-hairline bg-obsidian aspect-[16/10] group">
+<img alt="Upper Architecture macro view" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" decoding="async" id="spec-upper-img" loading="lazy" src="assets/prisma-upper.jpg"/>
+<div class="absolute top-2.5 left-2.5 sm:top-3 sm:left-3 px-2 py-0.5 sm:py-1 bg-obsidian/80 backdrop-blur-sm font-mono text-[9px] sm:text-[10px] text-bone tracking-widest uppercase rounded border border-hairline">
+          SPEC 01 // UPPER ARCHITECTURE
+        </div>
+</div>
+<!-- Reticle Retaining Box: stacked below photo on mobile so it never obscures details, floating overlay on sm+ -->
+<div class="mt-2.5 sm:mt-0 sm:absolute sm:bottom-4 sm:right-4 bg-obsidian/90 backdrop-blur-md p-3 rounded border border-cyan-400/50 shadow-2xl sm:max-w-[210px]">
+<div class="flex items-center justify-between text-cyan-300 font-mono text-[9px] mb-1">
+<span class="flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-ping"></span>
+              OPTICAL LOUPE 4.0X
+            </span>
+<span>420-680NM</span>
+</div>
+<p class="font-mono text-[10px] sm:text-[9px] text-bone/90 leading-snug sm:leading-tight">
+            高频微缝双色动力引线，在纳秒级反射角中折射紫外极光光谱。
+          </p>
+</div>
+</div>
+<!-- Right Spec Metadata Sheet -->
+<div class="lg:col-span-6 space-y-6">
+<div>
+<span class="font-mono text-xs text-cyan-400 tracking-widest uppercase">SECTION 01 / 鞋身鞋面</span>
+<h3 class="font-display text-xl sm:text-2xl font-bold text-bone mt-1">
+            极光偏光微织物与液态电镀流线饰片
+          </h3>
+<p class="text-ash text-xs sm:text-[13px] leading-relaxed mt-2 text-justify">
+            鞋面由经过 16 次梯度浸染的连续变色织线经纬编织而成，配合液态金属铬系真空电镀热熔骨架，在运动受力与光线流转中呈现出如同北纬 66° 冰岛极光般的动态多向偏光。
+          </p>
+</div>
+<!-- Technical Specification Matrix Table -->
+<div class="grid grid-cols-2 gap-3 font-mono text-xs">
+<div class="p-3 bg-surface-elevated rounded border border-hairline">
+<span class="block text-[10px] text-ash uppercase">产地与工坊来源</span>
+<span class="text-bone font-medium">意大利米兰高新织物实验室</span>
+</div>
+<div class="p-3 bg-surface-elevated rounded border border-hairline">
+<span class="block text-[10px] text-ash uppercase">偏光响应波长</span>
+<span class="text-cyan-300 font-medium">420nm - 680nm 连续光谱</span>
+</div>
+<div class="p-3 bg-surface-elevated rounded border border-hairline">
+<span class="block text-[10px] text-ash uppercase">车缝线规格与密度</span>
+<span class="text-bone font-medium">8 针 / 英寸 双色高强动力线</span>
+</div>
+<div class="p-3 bg-surface-elevated rounded border border-hairline">
+<span class="block text-[10px] text-ash uppercase">表面耐久性处理</span>
+<span class="text-bone font-medium">纳米疏水防刮防污电镀涂层</span>
+</div>
+</div>
+</div>
+</div>
+<!-- SPEC 02: CHASSIS & CRYPTIC PROVENANCE (Asymmetric 2-Column Inverted) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center bg-surface p-4 sm:p-8 rounded border border-hairline">
+<!-- Left Spec Metadata Sheet -->
+<div class="lg:col-span-6 space-y-6 order-2 lg:order-1">
+<div>
+<span class="font-mono text-xs text-rose-400 tracking-widest uppercase">SECTION 02 / 底盘与中底抗扭</span>
+<h3 class="font-display text-xl sm:text-2xl font-bold text-bone mt-1">
+            全掌幻彩 3K 碳纤抗扭片 &amp; 独立发光 NFC 芯体
+          </h3>
+<p class="text-ash text-xs sm:text-[13px] leading-relaxed mt-2 text-justify">
+            底盘中置贯穿式 Toray 碳纤维抗扭稳定架构，通过透明聚氨酯气室保护封装。中置集成微型近场通信 (NFC) 安全芯片，手机靠近即刻读取链上独一无二的数字身份所有权证书与铸造序列号。
+          </p>
+</div>
+<!-- Technical Specification Matrix Table -->
+<div class="grid grid-cols-2 gap-3 font-mono text-xs">
+<div class="p-3 bg-surface-elevated rounded border border-hairline">
+<span class="block text-[10px] text-ash uppercase">纤维标号与工艺</span>
+<span class="text-bone font-medium">Toray T-700 航空级 3K 偏光编织</span>
+</div>
+<div class="p-3 bg-surface-elevated rounded border border-hairline">
+<span class="block text-[10px] text-ash uppercase">底盘抗弯刚度</span>
+<span class="text-rose-300 font-medium">42.5 N·m TORSION RIGIDITY</span>
+</div>
+<div class="p-3 bg-surface-elevated rounded border border-hairline">
+<span class="block text-[10px] text-ash uppercase">芯片加密算法</span>
+<span class="text-bone font-medium">NTAG424 DNA (AES-128 硬件级)</span>
+</div>
+<div class="p-3 bg-surface-elevated rounded border border-hairline">
+<span class="block text-[10px] text-ash uppercase">序列物理刻印</span>
+<span class="text-bone font-medium">激光微孔独立刻号 (001-500)</span>
+</div>
+</div>
+</div>
+<!-- Right Visual with Responsive Square Loupe Card (Below image on mobile, floating overlay on desktop) -->
+<div class="lg:col-span-6 relative order-1 lg:order-2">
+<div class="relative rounded overflow-hidden border border-hairline bg-obsidian aspect-[16/10] group">
+<img alt="Chassis &amp; NFC macro view" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" decoding="async" id="spec-chassis-img" loading="lazy" src="assets/prisma-chassis.jpg"/>
+<div class="absolute top-2.5 right-2.5 sm:top-3 sm:right-3 px-2 py-0.5 sm:py-1 bg-obsidian/80 backdrop-blur-sm font-mono text-[9px] sm:text-[10px] text-bone tracking-widest uppercase rounded border border-hairline">
+          SPEC 02 // SKELETAL CHASSIS
+        </div>
+</div>
+<!-- Reticle Retaining Box: stacked below photo on mobile so it never obscures details, floating overlay on sm+ -->
+<div class="mt-2.5 sm:mt-0 sm:absolute sm:bottom-4 sm:left-4 bg-obsidian/90 backdrop-blur-md p-3 rounded border border-rose-400/50 shadow-2xl sm:max-w-[210px]">
+<div class="flex items-center justify-between text-rose-300 font-mono text-[9px] mb-1">
+<span class="flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-rose-400 animate-ping"></span>
+              MAGNIFY 3.5X
+            </span>
+<span>NTAG424 DNA</span>
+</div>
+<p class="font-mono text-[10px] sm:text-[9px] text-bone/90 leading-snug sm:leading-tight">
+            高硬度透明聚氨酯窗口下封装的原生电路拓扑与防伪微晶硅片。
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- SECTION 03: RELEASE CALENDAR & LIMITED ARCHIVE (UPCOMING DROPS)           -->
+<!-- ========================================================================= -->
+<section class="w-full max-w-7xl mx-auto px-6 lg:px-12 py-16 border-t border-hairline">
+<div class="flex flex-col sm:flex-row sm:items-end justify-between pb-8 border-b border-hairline gap-4">
+<div>
+<span class="font-mono text-xs text-ash tracking-widest uppercase">SCHEDULED REPOSITORIES</span>
+<h2 class="font-display text-2xl sm:text-3xl font-bold tracking-tight text-bone uppercase mt-1">
+          近期发售日程与限量档案 // DROP CALENDAR
+        </h2>
+</div>
+<div class="flex items-center gap-2 font-mono text-xs text-ash">
+<span>TIMEZONE: GMT+8</span>
+<span class="text-hairline">|</span>
+<span class="text-cyan-400">SMART RAFFLE PROTOCOL</span>
+</div>
+</div>
+<!-- Calendar Table Container -->
+<div class="overflow-x-auto mt-6">
+<table class="w-full text-left font-mono text-xs border-collapse">
+<thead>
+<tr class="border-b border-hairline text-ash uppercase text-[11px]">
+<th class="py-4 px-4 font-normal">DROP NO. / 序号</th>
+<th class="py-4 px-4 font-normal">MODEL SPECIFICATION / 鞋型名称</th>
+<th class="py-4 px-4 font-normal">ALLOTMENT / 发行量</th>
+<th class="py-4 px-4 font-normal">RELEASE DATE / 发售时间</th>
+<th class="py-4 px-4 font-normal text-right">ACTION / 操作</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-hairline">
+<!-- Drop 043 -->
+<tr class="hover:bg-surface/60 transition-colors group">
+<td class="py-4 px-4 font-bold text-bone">DROP 043</td>
+<td class="py-4 px-4">
+<span class="font-display font-semibold text-bone block text-sm">VORTEX-09 RAW TITANIUM</span>
+<span class="text-ash text-[10px]">原色钛金灰 / 仿生轻量外骨骼</span>
+</td>
+<td class="py-4 px-4 text-ash">全球限量 300 双</td>
+<td class="py-4 px-4 text-bone font-medium">2025.04.26 10:00 (GMT+8)</td>
+<td class="py-4 px-4 text-right">
+<button class="px-3 py-1.5 bg-surface-elevated hover:bg-bone hover:text-obsidian text-bone rounded border border-hairline transition-colors text-[11px] uppercase tracking-wider">
+                预约提醒 (REMIND) ☵
+              </button>
+</td>
+</tr>
+<!-- Drop 044 -->
+<tr class="hover:bg-surface/60 transition-colors group">
+<td class="py-4 px-4 font-bold text-bone">DROP 044</td>
+<td class="py-4 px-4">
+<span class="font-display font-semibold text-bone block text-sm">SOLIS LOW ARCHIVE EDITION</span>
+<span class="text-ash text-[10px]">太阳赤红 / 高密度防撕裂涂层帆布</span>
+</td>
+<td class="py-4 px-4 text-ash">全球限量 200 双</td>
+<td class="py-4 px-4 text-bone font-medium">2025.05.10 12:00 (GMT+8)</td>
+<td class="py-4 px-4 text-right">
+<button class="px-3 py-1.5 bg-surface-elevated hover:bg-bone hover:text-obsidian text-bone rounded border border-hairline transition-colors text-[11px] uppercase tracking-wider">
+                预约提醒 (REMIND) ☵
+              </button>
+</td>
+</tr>
+<!-- Drop 045 -->
+<tr class="hover:bg-surface/60 transition-colors group">
+<td class="py-4 px-4 font-bold text-bone">DROP 045</td>
+<td class="py-4 px-4">
+<span class="font-display font-semibold text-bone block text-sm">STRATA-02 LAB PROTOTYPE</span>
+<span class="text-ash text-[10px]">实验室试制原型 / 磁流体缓震概念</span>
+</td>
+<td class="py-4 px-4 text-ash">全球限量 150 双</td>
+<td class="py-4 px-4 text-bone font-medium">2025.05.28 20:00 (GMT+8)</td>
+<td class="py-4 px-4 text-right">
+<span class="inline-block px-3 py-1.5 text-ash bg-surface rounded border border-hairline text-[11px] uppercase tracking-wider">
+                内部试制 / 敬请期待
+              </span>
+</td>
+</tr>
+<!-- Past Drop 041 -->
+<tr class="opacity-50 hover:opacity-80 transition-opacity">
+<td class="py-4 px-4 font-bold text-ash">DROP 041</td>
+<td class="py-4 px-4">
+<span class="font-display font-medium text-ash block text-sm">OBSIDIAN-DUSK-00</span>
+<span class="text-ash/70 text-[10px]">黑曜石限定版 / 消光碳纤</span>
+</td>
+<td class="py-4 px-4 text-ash">全球限量 400 双</td>
+<td class="py-4 px-4 text-ash">2025.03.15</td>
+<td class="py-4 px-4 text-right">
+<span class="inline-block px-3 py-1 bg-obsidian text-ash rounded border border-hairline text-[11px] uppercase tracking-wider">
+                已售罄 (SOLD OUT)
+              </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- SECTION 04: AUTHENTICITY & PROTOCOL GUARANTEE                             -->
+<!-- ========================================================================= -->
+<section class="w-full max-w-7xl mx-auto px-6 lg:px-12 py-16 border-t border-hairline">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Card 01: Hardware Cryptography -->
+<div class="p-8 bg-surface rounded border border-hairline space-y-4">
+<div class="flex items-center justify-between">
+<span class="font-mono text-xs text-cyan-400 tracking-widest uppercase">AUTHENTICATION STANDARD</span>
+<span class="material-symbols-outlined text-cyan-400 text-xl">verified_user</span>
+</div>
+<h3 class="font-display text-xl font-bold text-bone">每一双均内置独立 NFC 芯片与物理证书</h3>
+<p class="font-mono text-xs text-ash leading-relaxed">
+          KŌBŌ 档案库发售的每一只球鞋均经过光学与物理微距双重标定。出厂时写入去中心化不可篡改身份哈希，支持任意 NFC 智能手机触碰即刻调取防伪验真界面。
+        </p>
+<div class="pt-2 flex flex-wrap items-center gap-x-4 gap-y-1.5 font-mono text-[10px] text-bone">
+<span>● HARDWARE-LEVEL ENCRYPTION</span>
+<span>● CIPHER SHA-256 HASH</span>
+</div>
+</div>
+<!-- Card 02: Allocation Fairness -->
+<div class="p-8 bg-surface rounded border border-hairline space-y-4">
+<div class="flex items-center justify-between">
+<span class="font-mono text-xs text-purple-400 tracking-widest uppercase">FAIR ALLOCATION PROTOCOL</span>
+<span class="material-symbols-outlined text-purple-400 text-xl">token</span>
+</div>
+<h3 class="font-display text-xl font-bold text-bone">实名抽签机制，杜绝脚本抢购与恶意炒作</h3>
+<p class="font-mono text-xs text-ash leading-relaxed">
+          严禁自动化批量注册机器人。抽签结果公示期使用公链当前区块高度随机数作为熵源生成中签地址序列，全程透明可追溯，确保限量球鞋归属真正的先锋收藏家。
+        </p>
+<div class="pt-2 flex flex-wrap items-center gap-x-4 gap-y-1.5 font-mono text-[10px] text-bone">
+<span>● ZERO-BOT ARCHITECTURE</span>
+<span>● RANDOM BEACON SEED</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script src="stage-engine.js?v=20261202-4"></script></main><footer class="w-full bg-surface border-t border-hairline pt-16 pb-12"><div class="max-w-7xl mx-auto px-6 lg:px-12"><div class="grid grid-cols-1 md:grid-cols-12 gap-12 pb-16 border-b border-hairline"><div class="md:col-span-5 space-y-4"><div class="font-display text-lg font-bold tracking-tight uppercase text-bone">KOBO ARCHIVE / 稀缺球鞋档案库</div><p class="text-ash text-xs leading-relaxed max-w-sm font-mono">STRUCTURAL SPECIFICATION &amp; LIMITED RAFFLE ALLOCATION PLATFORM. ARCHITECTURAL FOOTWEAR CATALOGING AND CRYPTOGRAPHIC PROVENANCE.</p><div class="pt-2"><span class="font-mono text-[11px] text-ash tracking-widest uppercase">EDITION REPOSITORY // VERIFIED PHYSICAL ASSETS</span></div></div><div class="md:col-span-4 space-y-3"><div class="font-mono text-xs uppercase tracking-widest text-bone">发售警报推送 // DROP NOTIFICATIONS</div><p class="text-ash text-xs font-mono">注册订阅以获取绝版复刻抽签资格与即时链上凭证公示。</p><div class="flex items-center max-w-md pt-1"><input class="bg-surface-elevated text-xs font-mono text-bone px-3.5 py-2.5 rounded-l border border-hairline focus:outline-none focus:border-vermilion w-full placeholder:text-ash/60" placeholder="ENTER IDENTITY / EMAIL" type="email"/><button class="bg-bone hover:bg-vermilion text-obsidian hover:text-bone transition-colors text-xs font-mono uppercase tracking-wider px-4 py-2.5 rounded-r font-medium shrink-0" type="button">SUBMIT</button></div></div><div class="md:col-span-3 flex flex-col justify-between space-y-4 md:items-end"><div class="text-left md:text-right space-y-1.5 font-mono text-xs text-ash"><div class="text-bone uppercase tracking-widest mb-2">DIRECT PROTOCOLS</div><a class="block hover:text-bone transition-colors" data-path="archive-collection" href="#">CATALOG INDEX</a><a class="block hover:text-bone transition-colors" data-path="traceability-verification" href="#">AUTHENTICATION SPEC</a><a class="block hover:text-bone transition-colors" data-path="user-raffles" href="#">ALLOCATION LEDGER</a></div></div></div><div class="pt-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 font-mono text-[11px] text-ash tracking-widest uppercase"><div>© 2024 KOBO ARCHIVE CO., LTD. ALL RIGHTS RESERVED.</div><div class="flex items-center gap-6"><span>LAT: 31.2304° N / LON: 121.4737° E</span><span>SECURED BY ARCHIVAL HASH</span></div></div></div></footer></body></html>

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.cloudflare/
+.medusa/
+coverage/
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.log
+*.tsbuildinfo

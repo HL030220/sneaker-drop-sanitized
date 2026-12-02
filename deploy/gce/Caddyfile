@@ -1,0 +1,12 @@
+api.example.com {
+    encode zstd gzip
+    reverse_proxy backend:9000
+}
+
+# 可选应急兜底（默认不启用；仅当未来需将前端也迁出 Cloudflare 时取消注释并将前端 dist 挂载到 /srv/storefront）：
+# store.example.com {
+#     encode zstd gzip
+#     root * /srv/storefront
+#     try_files {path} /index.html
+#     file_server
+# }

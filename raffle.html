@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>KŌBŌ ARCHIVE // AERO-01 PRISMA · 抽签登记</title><meta content="KŌBŌ ARCHIVE DROP NO. 042 — AERO-01 PRISMA 限量发售与链上防伪抽签登记。" name="description"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&amp;family=Space+Grotesk:wght@400;500;600;700&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:'class',theme:{extend:{colors:{'background':'#0E0E10','surface':'#16161A','surface-container':'#1E1E24','on-background':'#F4F3EF','on-surface':'#F4F3EF','on-surface-variant':'#8E8E93','outline':'rgba(244,243,239,0.12)','primary':'#C84B31','on-primary':'#F4F3EF','primary-container':'#C84B31'},fontFamily:{'sans':['Geist','sans-serif'],'headline':['Space Grotesk','sans-serif'],'mono':['Space Mono','monospace'],'body':['Geist','sans-serif']},borderRadius:{'none':'0px','DEFAULT':'4px','sm':'4px','md':'4px','lg':'4px','xl':'4px','full':'9999px'}}}};</script></head><body class="bg-background font-body text-on-surface antialiased selection:bg-primary selection:text-on-primary min-h-screen flex flex-col justify-between"><header class="fixed top-0 w-full z-50 bg-background/90 backdrop-blur-xl border-b border-outline"><div class="h-16 w-full px-4 sm:px-6 lg:px-12 flex items-center justify-between text-xs tracking-tight"><div class="flex items-center space-x-4 sm:space-x-6"><a class="font-headline font-bold text-sm tracking-wider uppercase text-on-surface hover:text-primary transition-colors whitespace-nowrap" data-path="archive-overview" href="index.html">KŌBŌ ARCHIVE</a><div class="hidden md:flex items-center space-x-2 text-[11px] font-mono text-on-surface-variant uppercase tracking-widest"><span class="text-outline">/</span><span>本期发售</span><span class="text-outline">/</span><span>DROP NO. 042</span><span class="text-outline">/</span><span class="text-on-surface">AERO-01 PRISMA</span></div></div><nav class="flex items-center space-x-3 sm:space-x-6 text-[11px] font-mono tracking-wider sm:tracking-widest uppercase" data-active-classes="text-on-surface border-b border-primary"><a aria-current="page" class="transition-colors py-1 text-on-surface border-b border-primary whitespace-nowrap" data-path="current-drop" href="#">当前发售</a><a class="hidden sm:inline text-on-surface-variant hover:text-on-surface transition-colors py-1 whitespace-nowrap" data-path="archive-index" href="#">历史档案</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1 whitespace-nowrap" data-path="my-raffles" href="#">我的抽签</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></nav></div></header><main class="w-full pt-16 bg-background flex-1"><div class="flex flex-col w-full">
+<div class="max-w-[1720px] mx-auto w-full px-4 sm:px-6 lg:px-12 py-8 lg:py-12">
+<!-- Breadcrumb & Status Ribbon -->
+<div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-white/[0.08] text-[11px] font-mono tracking-widest uppercase">
+<div class="flex items-center space-x-3 text-on-surface-variant">
+<span>ARCHIVE INDEX</span>
+<span class="text-white/20">/</span>
+<span>FOOTWEAR DIVISION</span>
+<span class="text-white/20">/</span>
+<span class="text-on-surface font-semibold">SERIES 04 : ARCHITECTURAL EXPERIMENTS</span>
+</div>
+<div class="flex items-center space-x-6">
+<div class="flex items-center space-x-2">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+<span class="text-emerald-400 font-mono tracking-wider">ON-CHAIN VERIFIED RAFFLE</span>
+</div>
+<span class="text-white/20">|</span>
+<span class="text-on-surface-variant">ALLOCATION QUOTA: 500 PAIRS</span>
+</div>
+</div>
+<!-- Main Architectural Split Layout (60% / 40%) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 pt-8 items-start">
+<!-- LEFT COLUMN: Editorial Gallery & Material Archive (7 cols ~ 58-60%) -->
+<section class="lg:col-span-7 flex flex-col space-y-12">
+<!-- EXHIBIT 01: Hero Profile Shot -->
+<article class="relative flex flex-col bg-surface overflow-hidden group">
+<div class="relative w-full aspect-[4/3] bg-surface-container overflow-hidden">
+<img alt="AERO-01 PRISMA architectural luxury sneaker floating in low-key studio lighting against dark concrete texture" class="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.02]" src="assets/prisma-hero.jpg"/>
+<!-- Visual Framing Guides -->
+<div class="absolute inset-0 border border-white/[0.06] pointer-events-none"></div>
+<div class="absolute top-2.5 left-2.5 sm:top-4 sm:left-4 bg-background/80 backdrop-blur-md px-2 sm:px-3 py-1 sm:py-1.5 border border-white/[0.1] flex items-center space-x-1.5 sm:space-x-2">
+<span class="w-1.5 h-1.5 bg-primary rounded-full"></span>
+<span class="text-[9px] sm:text-[10px] font-mono tracking-wider sm:tracking-widest text-on-surface uppercase">EXHIBIT // 01 · PERSPECTIVE ELEVATION</span>
+</div>
+<div class="hidden sm:block absolute bottom-4 right-4 bg-background/80 backdrop-blur-md px-3 py-1.5 border border-white/[0.1]">
+<span class="text-[10px] font-mono tracking-widest text-on-surface-variant uppercase">FIBER COMPOSITE // MATTE OBSIDIAN</span>
+</div>
+</div>
+<div class="p-6 bg-surface border-t border-white/[0.08] flex items-center justify-between">
+<div>
+<p class="text-[11px] font-mono text-on-surface-variant uppercase tracking-wider">PRIMARY FORM STUDY</p>
+<h3 class="text-sm font-headline font-semibold text-on-surface tracking-tight mt-0.5">野兽派几何切面中底与流线型复合悬浮鞋面</h3>
+</div>
+<span class="text-[10px] font-mono text-white/40 uppercase tracking-widest">FIG. 42-A</span>
+</div>
+</article>
+<!-- EXHIBIT 02: 2-Column Pair of Macro Detail Shots -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Detail 01: Leather Grain -->
+<article class="flex flex-col bg-surface border border-white/[0.08] overflow-hidden group">
+<div class="relative w-full aspect-square bg-surface-container overflow-hidden">
+<img alt="Macro close-up shot of AERO-01 PRISMA polychromatic woven upper and structural TPU rib" class="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105" decoding="async" loading="lazy" src="assets/prisma-upper.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent opacity-60"></div>
+<div class="absolute top-3 left-3 bg-background/90 backdrop-blur-sm px-2.5 py-1 border border-white/[0.08]">
+<span class="text-[9px] font-mono tracking-widest text-on-surface uppercase">MACRO SPEC 01</span>
+</div>
+</div>
+<div class="p-5 flex flex-col justify-between flex-1">
+<div>
+<h4 class="text-xs font-mono uppercase tracking-widest text-on-surface">意大利托斯卡纳植鞣小牛皮</h4>
+<p class="text-xs font-sans text-on-surface-variant mt-2 leading-relaxed">
+                  厚度精确控制在 1.40mm，保留天然毛孔微细纹理，采用哑光浸染工艺，具备高抗拉伸强度与透气亲肤质感。
+                </p>
+</div>
+<div class="pt-4 mt-4 border-t border-white/[0.06] flex justify-between text-[10px] font-mono text-on-surface-variant">
+<span>TENSILE STRENGTH</span>
+<span class="text-on-surface">≥ 28.5 MPa</span>
+</div>
+</div>
+</article>
+<!-- Detail 02: Carbon Shank & NFC -->
+<article class="flex flex-col bg-surface border border-white/[0.08] overflow-hidden group">
+<div class="relative w-full aspect-square bg-surface-container overflow-hidden">
+<img alt="High-detail macro photograph of exposed woven 3K carbon fiber torsion plate embedded into the rugged dark shoe sole with transparent NFC microchip window" class="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105" decoding="async" loading="lazy" src="assets/prisma-chassis.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent opacity-60"></div>
+<div class="absolute top-3 left-3 bg-background/90 backdrop-blur-sm px-2.5 py-1 border border-white/[0.08]">
+<span class="text-[9px] font-mono tracking-widest text-on-surface uppercase">MACRO SPEC 02</span>
+</div>
+</div>
+<div class="p-5 flex flex-col justify-between flex-1">
+<div>
+<h4 class="text-xs font-mono uppercase tracking-widest text-on-surface">航天级 3K 碳纤抗扭片 · NTAG424</h4>
+<p class="text-xs font-sans text-on-surface-variant mt-2 leading-relaxed">
+                  中足热压嵌入高模量 3K 预浸双向碳纤维编织稳定板，开孔内置 DNA 级别 SUN 动态密匙防伪芯片。
+                </p>
+</div>
+<div class="pt-4 mt-4 border-t border-white/[0.06] flex justify-between text-[10px] font-mono text-on-surface-variant">
+<span>SECURITY ENCRYPT</span>
+<span class="text-primary font-bold">AES-128 CRYPTO</span>
+</div>
+</div>
+</article>
+</div>
+<!-- EXHIBIT 03: Architectural Packaging Shot -->
+<article class="relative flex flex-col bg-surface border border-white/[0.08] overflow-hidden group">
+<div class="relative w-full aspect-[16/9] bg-surface-container overflow-hidden">
+<img alt="Monolithic architectural matte black presentation box opened revealing black sneakers nestled inside molded high-density foam, accompanied by a brushed titanium authenticity card and serial metal token" class="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.02]" decoding="async" loading="lazy" src="assets/raffle-packaging.jpg"/>
+<div class="absolute top-2.5 left-2.5 sm:top-4 sm:left-4 bg-background/80 backdrop-blur-md px-2 sm:px-3 py-1 sm:py-1.5 border border-white/[0.1] flex items-center space-x-1.5 sm:space-x-2">
+<span class="w-1.5 h-1.5 bg-primary rounded-full"></span>
+<span class="text-[9px] sm:text-[10px] font-mono tracking-wider sm:tracking-widest text-on-surface uppercase">EXHIBIT // 03 · MONOLITH PACKAGING</span>
+</div>
+</div>
+<div class="p-6 bg-surface flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<h4 class="text-xs font-mono uppercase tracking-widest text-on-surface">定制阳极氧化暗黑收纳箱 &amp; 钛金属独立证书</h4>
+<p class="text-xs font-sans text-on-surface-variant mt-1">每个盒盖激光镌刻 1/500 独占版号，内置 EVA 防震开模槽与收藏级冷感实体纪念币。</p>
+</div>
+<div class="flex items-center space-x-2 shrink-0">
+<span class="text-[10px] font-mono bg-surface-container px-3 py-1 border border-white/[0.08] text-on-surface-variant">TITANIUM GRADE 5</span>
+<span class="text-[10px] font-mono bg-surface-container px-3 py-1 border border-white/[0.08] text-primary">COLLECTOR SPEC</span>
+</div>
+</div>
+</article>
+<!-- Product Technical Specifications & Research Manifesto -->
+<div class="p-8 bg-surface border border-white/[0.08] space-y-6">
+<div class="flex items-baseline justify-between border-b border-white/[0.08] pb-4">
+<span class="text-xs font-mono tracking-widest text-primary uppercase">[ DESIGN MANIFESTO ]</span>
+<span class="text-[10px] font-mono text-on-surface-variant">LAB CODE: TOKYO // BERLIN ARCHIVE</span>
+</div>
+<div class="space-y-4">
+<h3 class="text-xl lg:text-2xl font-headline font-bold text-on-surface tracking-tight">
+              从重工业构造学到足底微观工程学的形体嬗变
+            </h3>
+<p class="text-xs lg:text-sm font-sans text-on-surface-variant leading-relaxed">
+              AERO-01 PRISMA 汲取野兽派建筑（Brutalism）中的巨石体量感与几何折角张力。摒弃了所有冗余的外层装饰，以纯粹的哑光黑炭材质为载体，通过解构主义切线将力量重构于地面接触面。大底由定制高抓地力橡胶基质与 3K 航天级热固碳纤维骨骼联合浇筑而成，在提供强劲抗扭转刚性的同时，带来精准的足弓回弹动能反馈。
+            </p>
+</div>
+<!-- Data Grid -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4">
+<div class="p-4 bg-surface-container border border-white/[0.06]">
+<span class="text-[10px] font-mono text-on-surface-variant uppercase block">全鞋克重 (SIZE 42)</span>
+<span class="text-lg font-mono font-bold text-on-surface mt-1 block">418g</span>
+<span class="text-[9px] font-mono text-emerald-400 mt-0.5 block">-14% 结构轻量化</span>
+</div>
+<div class="p-4 bg-surface-container border border-white/[0.06]">
+<span class="text-[10px] font-mono text-on-surface-variant uppercase block">前后掌落差</span>
+<span class="text-lg font-mono font-bold text-on-surface mt-1 block">8.0mm</span>
+<span class="text-[9px] font-mono text-on-surface-variant mt-0.5 block">自然步态力学平衡</span>
+</div>
+<div class="p-4 bg-surface-container border border-white/[0.06]">
+<span class="text-[10px] font-mono text-on-surface-variant uppercase block">碳纤刚性模量</span>
+<span class="text-lg font-mono font-bold text-on-surface mt-1 block">230 GPa</span>
+<span class="text-[9px] font-mono text-on-surface-variant mt-0.5 block">Toray T700 航天复材</span>
+</div>
+<div class="p-4 bg-surface-container border border-white/[0.06]">
+<span class="text-[10px] font-mono text-on-surface-variant uppercase block">手工制配工时</span>
+<span class="text-lg font-mono font-bold text-on-surface mt-1 block">18.5 hrs</span>
+<span class="text-[9px] font-mono text-on-surface-variant mt-0.5 block">手工压制与边缘打磨</span>
+</div>
+</div>
+</div>
+</section>
+<!-- RIGHT COLUMN: Sticky Raffle Entry Panel (5 cols ~ 40-42%) -->
+<aside class="lg:col-span-5 lg:sticky lg:top-20 flex flex-col space-y-6">
+<!-- Main Raffle Console Card -->
+<div class="p-6 sm:p-8 bg-surface border border-white/[0.1] shadow-2xl relative overflow-hidden">
+<!-- Subtle Accent Line -->
+<div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-primary to-transparent"></div>
+<!-- Metadata Header -->
+<div class="flex items-center justify-between gap-2 pb-5 border-b border-white/[0.08]">
+<div class="flex items-center space-x-3">
+<span class="text-[11px] font-mono text-on-surface tracking-wider font-semibold">SKU: KB-A01-2026</span>
+<span class="text-white/20">|</span>
+<span class="text-[11px] font-mono text-primary font-semibold tracking-wider">DROP NO. 042</span>
+</div>
+<div class="flex items-center space-x-2 px-2.5 py-1 bg-surface-container border border-white/[0.06]">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-ping"></span>
+<span class="text-[10px] font-mono uppercase text-on-surface tracking-widest">抽签进行中 (LIVE ALLOCATION)</span>
+</div>
+</div>
+<!-- Product Title & Price -->
+<div class="pt-6">
+<h1 class="text-3xl sm:text-4xl font-headline font-bold text-on-surface tracking-tight leading-none uppercase">
+              AERO-01 PRISMA
+            </h1>
+<p class="text-xs font-mono text-on-surface-variant uppercase tracking-widest mt-2">
+              BRUTALIST SCULPTURAL ARCHITECTURE // LIMITED EDITION
+            </p>
+<div class="mt-6 flex items-baseline justify-between">
+<div>
+<span class="text-xs font-mono text-on-surface-variant mr-1">OFFICIAL DROP PRICE</span>
+<div class="text-2xl sm:text-3xl font-mono font-bold text-on-surface tracking-tight">
+                  RM 3,280 <span class="text-xs font-normal text-on-surface-variant font-sans">MYR</span>
+</div>
+</div>
+<span class="text-[10px] font-mono text-on-surface-variant text-right border-l border-white/[0.08] pl-3">
+                含定制铝合金展示箱<br/>及专属手写编号证书
+              </span>
+</div>
+</div>
+<!-- Countdown Timer Container -->
+<div class="mt-6 p-4 bg-background border border-white/[0.08]">
+<div class="flex items-center justify-between text-[11px] font-mono text-on-surface-variant mb-2">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-primary">timer</span>
+                距离本期抽签截止还剩:
+              </span>
+<span class="text-primary font-mono font-semibold">STAGE 1/2</span>
+</div>
+<div class="grid grid-cols-4 gap-2 text-center my-3" id="countdown-timer">
+<div class="bg-surface-container py-2 border border-white/[0.06]">
+<div class="text-lg sm:text-xl font-mono font-bold text-on-surface" id="cd-days">02</div>
+<div class="text-[9px] font-mono text-on-surface-variant uppercase">天 (DAYS)</div>
+</div>
+<div class="bg-surface-container py-2 border border-white/[0.06]">
+<div class="text-lg sm:text-xl font-mono font-bold text-on-surface" id="cd-hours">14</div>
+<div class="text-[9px] font-mono text-on-surface-variant uppercase">时 (HRS)</div>
+</div>
+<div class="bg-surface-container py-2 border border-white/[0.06]">
+<div class="text-lg sm:text-xl font-mono font-bold text-on-surface" id="cd-mins">38</div>
+<div class="text-[9px] font-mono text-on-surface-variant uppercase">分 (MIN)</div>
+</div>
+<div class="bg-surface-container py-2 border border-white/[0.06]">
+<div class="text-lg sm:text-xl font-mono font-bold text-primary" id="cd-secs">12</div>
+<div class="text-[9px] font-mono text-on-surface-variant uppercase">秒 (SEC)</div>
+</div>
+</div>
+<div class="text-[10px] font-mono text-center text-on-surface-variant pt-2 border-t border-white/[0.06] flex items-center justify-center gap-2">
+<span class="w-1 h-1 rounded-full bg-primary"></span>
+<span>全球限量 500 双 · 每人限抽 1 双 · 链上智能合约公证摇号</span>
+</div>
+</div>
+<!-- Interactive Size Selector -->
+<div class="mt-8 space-y-3">
+<div class="flex items-center justify-between text-xs">
+<span class="font-mono text-on-surface uppercase tracking-wider font-semibold">
+                尺码选择 (SELECT SIZE)
+              </span>
+<div class="flex items-center space-x-3 text-[11px] font-mono">
+<div class="flex bg-surface-container p-0.5 border border-white/[0.08]" id="unit-switcher">
+<button class="px-2 py-0.5 text-on-surface bg-background font-semibold" data-unit="EU" type="button">EU</button>
+<button class="px-2 py-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-unit="US" type="button">US</button>
+</div>
+<button class="text-on-surface-variant hover:text-primary transition-colors underline underline-offset-4 flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[13px]">straighten</span>
+                  尺码指南
+                </button>
+</div>
+</div>
+<!-- Size Grid -->
+<div class="grid grid-cols-4 gap-2 font-mono text-xs" id="size-selector-grid">
+<button class="size-btn py-3 px-2 text-center bg-surface-container border border-white/[0.08] hover:border-white/30 text-on-surface transition-all flex flex-col items-center justify-center" data-size="EU 39" type="button">
+<span class="font-medium">39</span>
+<span class="text-[9px] text-on-surface-variant">245mm</span>
+</button>
+<button class="size-btn py-3 px-2 text-center bg-surface-container border border-white/[0.08] hover:border-white/30 text-on-surface transition-all flex flex-col items-center justify-center" data-size="EU 40" type="button">
+<span class="font-medium">40</span>
+<span class="text-[9px] text-on-surface-variant">250mm</span>
+</button>
+<button class="size-btn py-3 px-2 text-center bg-surface-container border border-white/[0.08] hover:border-white/30 text-on-surface transition-all flex flex-col items-center justify-center" data-size="EU 41" type="button">
+<span class="font-medium">41</span>
+<span class="text-[9px] text-on-surface-variant">260mm</span>
+</button>
+<button class="size-btn py-3 px-2 text-center bg-surface-container border border-white/[0.08] hover:border-white/30 text-on-surface transition-all flex flex-col items-center justify-center" data-size="EU 42" type="button">
+<span class="font-medium">42</span>
+<span class="text-[9px] text-on-surface-variant">265mm</span>
+</button>
+<!-- ACTIVE SELECTED STATE: EU 42.5 -->
+<button class="size-btn py-3 px-2 text-center bg-on-surface border-2 border-primary text-background transition-all flex flex-col items-center justify-center relative shadow-lg" data-size="EU 42.5" type="button">
+<span class="font-bold text-sm">42.5</span>
+<span class="text-[9px] font-bold text-primary">已选择 (SELECTED)</span>
+</button>
+<button class="size-btn py-3 px-2 text-center bg-surface-container border border-white/[0.08] hover:border-white/30 text-on-surface transition-all flex flex-col items-center justify-center" data-size="EU 43" type="button">
+<span class="font-medium">43</span>
+<span class="text-[9px] text-on-surface-variant">275mm</span>
+</button>
+<!-- DISABLED STATE: EU 44 -->
+<button class="py-3 px-2 text-center bg-background/50 border border-white/[0.04] text-white/20 cursor-not-allowed flex flex-col items-center justify-center relative" disabled="" type="button">
+<span class="line-through font-mono">44</span>
+<span class="text-[8px] uppercase tracking-tighter">缺货 / SOLD</span>
+</button>
+<!-- DISABLED STATE: EU 45 -->
+<button class="py-3 px-2 text-center bg-background/50 border border-white/[0.04] text-white/20 cursor-not-allowed flex flex-col items-center justify-center relative" disabled="" type="button">
+<span class="line-through font-mono">45</span>
+<span class="text-[8px] uppercase tracking-tighter">缺货 / SOLD</span>
+</button>
+</div>
+<p class="text-[11px] font-mono text-on-surface-variant pt-1">
+              当前选定规格：<span class="text-on-surface font-semibold" id="selected-size-label">EU 42.5 / US 9.0 (内长 270mm)</span>
+</p>
+</div>
+<!-- Raffle Entry Form Details -->
+<div class="mt-8 space-y-4 pt-6 border-t border-white/[0.08]">
+<div class="space-y-1.5">
+<label class="block text-[11px] font-mono text-on-surface uppercase tracking-wider flex justify-between">
+<span>配送目的地 / 详细地址 (DESTINATION)</span>
+<span class="text-on-surface-variant">默认注册地址</span>
+</label>
+<div class="relative">
+<input class="w-full bg-surface-container border border-white/[0.1] text-xs font-mono text-on-surface px-3 py-2.5 focus:border-primary focus:outline-none transition-colors" type="text" value="北京市朝阳区三里屯路 19 号三里屯太古里北区 N8-02"/>
+<button class="absolute right-2.5 top-1/2 -translate-y-1/2 text-[10px] font-mono text-primary hover:underline" type="button">
+                  修改
+                </button>
+</div>
+</div>
+<div class="space-y-1.5">
+<label class="block text-[11px] font-mono text-on-surface uppercase tracking-wider">
+                预留安全手机号及短信验证 (SECURITY VERIFICATION)
+              </label>
+<div class="grid grid-cols-12 gap-2">
+<div class="col-span-8 flex bg-surface-container border border-white/[0.1] items-center px-3 py-2">
+<span class="text-xs font-mono text-on-surface-variant mr-2 select-none">+86</span>
+<input class="bg-transparent text-xs font-mono text-on-surface focus:outline-none w-full" type="tel" value="186 •••• 9042"/>
+</div>
+<button class="col-span-4 bg-surface-container hover:bg-white/[0.08] border border-white/[0.1] text-[11px] font-mono text-on-surface py-2 px-1 text-center transition-colors" type="button">
+                  获取验证码
+                </button>
+</div>
+</div>
+<!-- Pre-auth guarantee box -->
+<div class="p-3 bg-surface-container/60 border border-white/[0.06] flex items-start space-x-2 text-[10px] font-mono text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[14px] shrink-0 mt-0.5">verified_user</span>
+<span>
+                为杜绝自动化脚本与虚假账号，登记抽签将发起 RM 0.01 银行卡预授权，中签结果公布前不冻结全额款项。
+              </span>
+</div>
+<!-- Main CTA Button -->
+<div class="pt-2">
+<button class="w-full py-4 bg-primary hover:bg-primary/90 text-on-primary font-headline font-bold text-sm tracking-widest uppercase transition-all duration-200 flex items-center justify-center space-x-3 shadow-xl active:scale-[0.99]" id="submit-raffle-btn" type="button">
+<span>提交抽签资格 (ENTER DRAW)</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<div class="flex items-center justify-between text-[10px] font-mono text-on-surface-variant mt-2 px-1">
+<span>实名制身份核验</span>
+<span>•</span>
+<span>冻结预授权额度</span>
+<span>•</span>
+<span>链上防女巫机制 (ANTI-BOT)</span>
+</div>
+</div>
+</div>
+<!-- Specification Accordions -->
+<div class="mt-8 border-t border-white/[0.08] divide-y divide-white/[0.08]">
+<!-- Accordion 01 -->
+<details class="group py-3 cursor-pointer" open="">
+<summary class="flex items-center justify-between text-xs font-mono uppercase tracking-wider text-on-surface list-none">
+<span class="flex items-center space-x-2 font-semibold">
+<span class="text-primary">01 /</span>
+<span>材质与工艺参数 (SPECIFICATIONS &amp; MATERIALS)</span>
+</span>
+<span class="material-symbols-outlined text-sm text-on-surface-variant transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="pt-3 pb-1 text-xs text-on-surface-variant font-sans space-y-2">
+<p><strong>鞋面材质：</strong>意大利托斯卡纳重磅植鞣牛皮 (1.4mm) + 军工级防撕裂网布嵌板。</p>
+<p><strong>中底支撑：</strong>真空热压 3K 斜纹编织碳素纤维抗扭板 (TORAY T-700 航天级)。</p>
+<p><strong>外底构造：</strong>自适应几何高抓地抓地橡胶配方，配有深切导水排泥齿纹。</p>
+<p><strong>智能硬件：</strong>出厂集成 NXP NTAG424 DNA NFC 芯片，支持动态密码双向核验。</p>
+</div>
+</details>
+<!-- Accordion 02 -->
+<details class="group py-3 cursor-pointer">
+<summary class="flex items-center justify-between text-xs font-mono uppercase tracking-wider text-on-surface list-none">
+<span class="flex items-center space-x-2 font-semibold">
+<span class="text-primary">02 /</span>
+<span>抽签与中签扣款规则 (DRAW &amp; ALLOCATION RULES)</span>
+</span>
+<span class="material-symbols-outlined text-sm text-on-surface-variant transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="pt-3 pb-1 text-xs text-on-surface-variant font-sans space-y-2 leading-relaxed">
+<p>1. 本次抽签采用 Chainlink VRF (可验证随机函数) 在以太坊主网生成随机中签种子，全程公开不可篡改。</p>
+<p>2. 抽签截止时间后 30 分钟内公布名单，系统将自动发起中签者绑定的银行卡全额扣款 RM 3,280。</p>
+<p>3. 扣款失败将顺延名额至候补候选人，未中签用户将不会产生任何交易支出。</p>
+</div>
+</details>
+<!-- Accordion 03 -->
+<details class="group py-3 cursor-pointer">
+<summary class="flex items-center justify-between text-xs font-mono uppercase tracking-wider text-on-surface list-none">
+<span class="flex items-center space-x-2 font-semibold">
+<span class="text-primary">03 /</span>
+<span>NFC 正品溯源与配送说明 (CRYPTOGRAPHIC PROVENANCE)</span>
+</span>
+<span class="material-symbols-outlined text-sm text-on-surface-variant transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="pt-3 pb-1 text-xs text-on-surface-variant font-sans space-y-2 leading-relaxed">
+<p>每一双 AERO-01 PRISMA 均配有独一无二的链上数字所有权凭据 (NFT Passport)。</p>
+<p>收到鞋款后，使用具备 NFC 功能的智能手机触碰左脚外底碳板开孔处，即可即时读取出厂生产序列号、公证哈希与防伪权属证书。</p>
+<p>顺丰特快保价配送，采用双层定制缓冲航空箱，发货后预计 48 小时内送达。</p>
+</div>
+</details>
+</div>
+</div>
+<!-- Secondary Support Box -->
+<div class="p-4 bg-surface border border-white/[0.06] flex items-center justify-between text-xs font-mono text-on-surface-variant">
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-base text-on-surface">shield</span>
+<span>KOBO GUARANTEE // 100% 正品原封检验</span>
+</div>
+<a class="text-primary hover:underline" href="#">联系档案顾问 →</a>
+</div>
+</aside>
+</div>
+<!-- Bottom Archive Series Showcase / Related Drops -->
+<section class="mt-20 pt-12 border-t border-white/[0.08]">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+<div>
+<span class="text-xs font-mono text-primary uppercase tracking-widest">[ UPCOMING EXPERIMENTS ]</span>
+<h2 class="text-2xl font-headline font-bold text-on-surface mt-1 uppercase">
+            相关设计企划与即将开启的发售档案
+          </h2>
+</div>
+<a class="text-xs font-mono text-on-surface-variant hover:text-on-surface uppercase tracking-widest flex items-center gap-1" href="#">
+          查看完整发售日历 (VIEW ALL DROPS)
+          <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Upcoming Card 01 -->
+<article class="bg-surface border border-white/[0.08] p-5 flex flex-col justify-between group hover:border-white/20 transition-colors">
+<div>
+<div class="flex items-center justify-between text-[10px] font-mono text-on-surface-variant pb-3 border-b border-white/[0.06]">
+<span>DROP NO. 043</span>
+<span class="text-primary">SOON // 2026.04.15</span>
+</div>
+<div class="pt-4">
+<span class="text-[10px] font-mono text-on-surface-variant">RUNNING DIVISION</span>
+<h4 class="text-base font-headline font-bold text-on-surface uppercase group-hover:text-primary transition-colors">
+                KINETIC-02 APEX "TITAN"
+              </h4>
+<p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                超轻量无缝针织结构，搭载双密度 Pebax 超临界发泡中底与外露式钛合金足弓托架。
+              </p>
+</div>
+</div>
+<div class="pt-6 mt-6 border-t border-white/[0.06] flex items-center justify-between text-xs font-mono">
+<span class="text-on-surface">RM 2,890</span>
+<span class="text-on-surface-variant">限量 300 双</span>
+</div>
+</article>
+<!-- Upcoming Card 02 -->
+<article class="bg-surface border border-white/[0.08] p-5 flex flex-col justify-between group hover:border-white/20 transition-colors">
+<div>
+<div class="flex items-center justify-between text-[10px] font-mono text-on-surface-variant pb-3 border-b border-white/[0.06]">
+<span>DROP NO. 044</span>
+<span class="text-on-surface-variant">EST. 2026.05.02</span>
+</div>
+<div class="pt-4">
+<span class="text-[10px] font-mono text-on-surface-variant">TACTICAL DIVISION</span>
+<h4 class="text-base font-headline font-bold text-on-surface uppercase group-hover:text-primary transition-colors">
+                CHRONO-BOOT "CONCRETE"
+              </h4>
+<p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                全天候防泼水 Cordura 500D 复合面料，Vibram 极寒冰面防滑底与快拆式磁吸扣具。
+              </p>
+</div>
+</div>
+<div class="pt-6 mt-6 border-t border-white/[0.06] flex items-center justify-between text-xs font-mono">
+<span class="text-on-surface">RM 3,650</span>
+<span class="text-on-surface-variant">限量 450 双</span>
+</div>
+</article>
+<!-- Upcoming Card 03 -->
+<article class="bg-surface border border-white/[0.08] p-5 flex flex-col justify-between group hover:border-white/20 transition-colors">
+<div>
+<div class="flex items-center justify-between text-[10px] font-mono text-on-surface-variant pb-3 border-b border-white/[0.06]">
+<span>RETRO ARCHIVE</span>
+<span class="text-emerald-400">ARCHIVED</span>
+</div>
+<div class="pt-4">
+<span class="text-[10px] font-mono text-on-surface-variant">COLLABORATION 009</span>
+<h4 class="text-base font-headline font-bold text-on-surface uppercase group-hover:text-primary transition-colors">
+                AERO-00 PROTOTYPE "RAW"
+              </h4>
+<p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                最初始原初试验样本，未打磨碳纤本色与半透明乳胶外底，现存巴黎工作室馆藏。
+              </p>
+</div>
+</div>
+<div class="pt-6 mt-6 border-t border-white/[0.06] flex items-center justify-between text-xs font-mono">
+<span class="text-on-surface-variant">PERMANENT EXHIBIT</span>
+<span class="text-primary font-semibold">VIEW MUSEUM ↗</span>
+</div>
+</article>
+</div>
+</section>
+</div>
+<!-- Client-side Micro-interactions -->
+<script>
+    (function initKoboRaffle() {
+      // Countdown Timer simulation
+      let totalSeconds = 2 * 86400 + 14 * 3600 + 38 * 60 + 12;
+      const elDays = document.getElementById('cd-days');
+      const elHours = document.getElementById('cd-hours');
+      const elMins = document.getElementById('cd-mins');
+      const elSecs = document.getElementById('cd-secs');
+
+      setInterval(function() {
+        if (totalSeconds > 0) {
+          totalSeconds--;
+          const days = Math.floor(totalSeconds / 86400);
+          const hours = Math.floor((totalSeconds % 86400) / 3600);
+          const mins = Math.floor((totalSeconds % 3600) / 60);
+          const secs = totalSeconds % 60;
+          if (elDays) elDays.textContent = String(days).padStart(2, '0');
+          if (elHours) elHours.textContent = String(hours).padStart(2, '0');
+          if (elMins) elMins.textContent = String(mins).padStart(2, '0');
+          if (elSecs) elSecs.textContent = String(secs).padStart(2, '0');
+        }
+      }, 1000);
+
+      // Interactive Size Selector
+      const sizeButtons = document.querySelectorAll('.size-btn');
+      const sizeLabel = document.getElementById('selected-size-label');
+      
+      const sizeMap = {
+        'EU 39': 'EU 39 / US 6.5 (内长 245mm)',
+        'EU 40': 'EU 40 / US 7.0 (内长 250mm)',
+        'EU 41': 'EU 41 / US 8.0 (内长 260mm)',
+        'EU 42': 'EU 42 / US 8.5 (内长 265mm)',
+        'EU 42.5': 'EU 42.5 / US 9.0 (内长 270mm)',
+        'EU 43': 'EU 43 / US 9.5 (内长 275mm)'
+      };
+
+      sizeButtons.forEach(btn => {
+        btn.addEventListener('click', function() {
+          sizeButtons.forEach(b => {
+            b.className = 'size-btn py-3 px-2 text-center bg-surface-container border border-white/[0.08] hover:border-white/30 text-on-surface transition-all flex flex-col items-center justify-center';
+            const sub = b.querySelector('span:nth-child(2)');
+            if (sub && sub.innerText.includes('SELECTED')) {
+              sub.innerText = '270mm';
+              sub.className = 'text-[9px] text-on-surface-variant';
+            }
+          });
+
+          this.className = 'size-btn py-3 px-2 text-center bg-on-surface border-2 border-primary text-background transition-all flex flex-col items-center justify-center relative shadow-lg';
+          const subSpan = this.querySelector('span:nth-child(2)');
+          if (subSpan) {
+            subSpan.innerText = '已选择 (SELECTED)';
+            subSpan.className = 'text-[9px] font-bold text-primary';
+          }
+          const sizeVal = this.getAttribute('data-size');
+          if (sizeLabel && sizeMap[sizeVal]) {
+            sizeLabel.textContent = sizeMap[sizeVal];
+          }
+        });
+      });
+
+      // Submit Raffle CTA Interaction
+      const submitBtn = document.getElementById('submit-raffle-btn');
+      if (submitBtn) {
+        submitBtn.addEventListener('click', function() {
+          const originalText = this.innerHTML;
+          this.innerHTML = '<span class="inline-block animate-spin mr-2">⟳</span> 智能合约正在排队确认...';
+          this.classList.add('opacity-80', 'cursor-wait');
+          setTimeout(() => {
+            this.innerHTML = '✓ 已完成抽签凭据登记 · 编号 #8841';
+            this.classList.remove('opacity-80', 'cursor-wait', 'bg-primary');
+            this.classList.add('bg-emerald-600', 'text-white');
+          }, 1200);
+        });
+      }
+    })();
+  </script>
+</div></main><footer class="w-full bg-background border-t border-outline py-6"><div class="w-full px-6 lg:px-12 flex flex-col md:flex-row items-center justify-between gap-4 text-[10px] font-mono tracking-widest text-on-surface-variant uppercase"><div>© 2026 KŌBŌ ARCHIVE CO., LTD. ALL RIGHTS RESERVED.</div><div class="flex items-center space-x-8"><a class="hover:text-on-surface transition-colors" data-path="terms-of-service" href="#">服务条款</a><a class="hover:text-on-surface transition-colors" data-path="privacy-policy" href="#">隐私政策</a><a class="hover:text-on-surface transition-colors" data-path="verification-protocol" href="#">溯源验证</a></div></div></footer></body></html>

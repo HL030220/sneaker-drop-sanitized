@@ -1,0 +1,13 @@
+nodeLinker: hoisted
+allowBuilds:
+  "@medusajs/telemetry": true
+  "@swc/core": true
+  "esbuild": true
+  "msgpackr-extract": true
+  "protobufjs": true
+onlyBuiltDependencies:
+  - "@medusajs/telemetry"
+  - "@swc/core"
+  - "esbuild"
+  - "msgpackr-extract"
+  - "protobufjs"
